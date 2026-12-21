@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=".github/assets/banner.png" alt="The fixin app's Scan screen on a phone, next to the fixin wordmark" width="100%">
+  <img src="assets/banner.png" alt="The fixin app's Scan screen on a phone, next to the fixin wordmark" width="100%">
 </p>
 
 <h3 align="center">Point your camera at the problem. Get a likely diagnosis and a guide to fixing it.</h3>
@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/MatthewMcLellan/fixin-releases/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/MatthewMcLellan/fixin-releases?label=latest&color=3E48DA&style=flat-square"></a>
+  <a href="https://github.com/AM-Solutions-LLC/fixin-Android-Release/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/AM-Solutions-LLC/fixin-Android-Release?label=latest&color=3E48DA&style=flat-square"></a>
   <img alt="Requires Android 7.0 or later" src="https://img.shields.io/badge/Android-7.0%2B-3DDC84?logo=android&logoColor=white&style=flat-square">
 </p>
 
@@ -24,7 +24,7 @@
 | Where | Best for | |
 | --- | --- | --- |
 | **Google Play** | Most people. Installs and updates automatically. | [Open in Google Play](https://play.google.com/store/apps/details?id=com.fixin.android) |
-| **This page** | Phones without Google Play, or trying a test build early. | [Latest APK](https://github.com/MatthewMcLellan/fixin-releases/releases/latest) · [All releases](https://github.com/MatthewMcLellan/fixin-releases/releases) |
+| **This page** | Phones without Google Play, or trying a test build early. | [Latest APK](https://github.com/AM-Solutions-LLC/fixin-Android-Release/releases/latest) · [All releases](https://github.com/AM-Solutions-LLC/fixin-Android-Release/releases) |
 
 The release marked **Latest** is the stable build. **Pre-release** builds are for testing and may be rough around the edges.
 
@@ -33,7 +33,7 @@ The release marked **Latest** is the stable build. **Pre-release** builds are fo
 
 ### Installing the APK
 
-1. Open the [latest release](https://github.com/MatthewMcLellan/fixin-releases/releases/latest) and download the `.apk` file under **Assets**.
+1. Open the [latest release](https://github.com/AM-Solutions-LLC/fixin-Android-Release/releases/latest) and download the `.apk` file under **Assets**.
 2. Open the file on your phone. Android asks whether your browser or file manager may install apps. Allow it.
 3. Tap **Install**. You can turn that permission off again afterwards in Settings.
 
