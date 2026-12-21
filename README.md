@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="The fixin app's Scan screen on a phone, next to the fixin wordmark" width="100%">
+  <img src=".github/assets/banner.png" alt="The fixin app's Scan screen on a phone, next to the fixin wordmark" width="100%">
 </p>
 
 <h3 align="center">Point your camera at the problem. Get a likely diagnosis and a guide to fixing it.</h3>
