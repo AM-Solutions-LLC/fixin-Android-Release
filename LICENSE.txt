@@ -1,0 +1,19 @@
+Copyright (c) 2026 AM Solutions. All rights reserved.
+
+fixin and every file in this repository and its releases, including the
+Android app packages (APK files), are proprietary to AM Solutions. They are
+not open source.
+
+You may download the fixin app from this repository and install it on
+devices you own or control, for your personal, non-commercial use, under the
+fixin End User License Agreement:
+https://amsolutions-sea.com/eula
+
+You may not redistribute, sell, rent, mirror or re-upload the app or any file
+from this repository, or modify, decompile or reverse-engineer the app, except
+where applicable law allows it or AM Solutions has given written permission.
+
+Use of the app is also covered by the Privacy Policy:
+https://amsolutions-sea.com/privacypolicy
+
+Questions: help@fixin-support.com
